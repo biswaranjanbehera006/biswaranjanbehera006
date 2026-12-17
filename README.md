@@ -7,7 +7,7 @@
   <a href="mailto:biswaranjanbehera006@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
   </a>
-  <a href="https://www.linkedin.com/in/biswa-ranjan-behera/" target="_blank">
+  <a target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="https://biswa-ranjan-portfolio.vercel.app/" target="_blank">
@@ -85,7 +85,7 @@
   <a href="mailto:biswaranjanbehera006@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://www.linkedin.com/in/biswa-ranjan-behera/" target="_blank">
+  <a  target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://biswa-ranjan-portfolio.vercel.app/" target="_blank">
