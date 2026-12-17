@@ -10,7 +10,7 @@
   <a target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="https://biswa-ranjan-portfolio.vercel.app/" target="_blank">
+  <a target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-24292e?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
   </a>
 </p>
@@ -88,7 +88,7 @@
   <a  target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://biswa-ranjan-portfolio.vercel.app/" target="_blank">
+  <a target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-24292e?style=flat-square&logo=vercel&logoColor=white" />
   </a>
 </p>
